@@ -1,0 +1,17 @@
+session:
+  out_dir: data/session_001
+  duration_sec: 60
+  max_pair_dt_ms: 50
+  drop_policy: drop_newest   # drop_newest or drop_oldest
+  queue_size: 300
+
+ouster:
+  host: 192.168.88.25
+  intensity_field: SIGNAL    # SIGNAL or REFLECTIVITY
+  save_metadata: true
+
+
+camera:
+  index: 0
+  api: DSHOW                 # DSHOW or ANY
+  save_ext: jpg

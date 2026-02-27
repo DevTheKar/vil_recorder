@@ -1,0 +1,10 @@
+translation_m:
+  x: 1.223
+  y: -0.924
+  z: -3.0
+rotation_rpy_deg:
+  roll: -15.87
+  pitch: -1.4
+  yaw: 0.03
+note: This file represents Pc = (R_tweak @ R_axis) * Pl + t, with R_axis fixed to
+  map lidar(x fwd,y left,z up) to camera(x right,y down,z fwd).

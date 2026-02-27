@@ -1,0 +1,18 @@
+image_width: 640
+image_height: 480
+fov_x_deg: 70.0
+camera_matrix:
+  fx: 457.0073621574767
+  fy: 457.0073621574767
+  cx: 320.0
+  cy: 240.0
+distortion:
+  model: none
+  k1: 0.0
+  k2: 0.0
+  p1: 0.0
+  p2: 0.0
+  k3: 0.0
+source:
+  camera_index: 1
+  backend: DSHOW
